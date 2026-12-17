@@ -14,7 +14,7 @@ function comprar() {
 //Declarar valores: lugares, quantidade
 function ingressoPista(quantidade) {
     let qtdPista = parseInt(document.getElementById('qtd-pista').textContent);
-    if (quantidade > qtdPista) {
+    if (quantidade > qtdPista || quantidade < 0) {
         alert ('Quantidade Indisponível');
     } else {
         qtdPista = qtdPista - quantidade;
@@ -26,7 +26,7 @@ function ingressoPista(quantidade) {
 
 function ingressoSuperior(quantidade) {
     let qtdSuperior= parseInt(document.getElementById('qtd-superior').textContent);
-    if (quantidade > qtdSuperior) {
+    if (quantidade > qtdSuperior || quantidade < 0) {
         alert ('Quantidade Indisponível');
     } else {
         qtdSuperior = qtdSuperior - quantidade;
@@ -38,7 +38,7 @@ function ingressoSuperior(quantidade) {
 
 function ingressoInferior(quantidade) {
     let qtdInferior = parseInt(document.getElementById('qtd-inferior').textContent);
-    if (quantidade > qtdInferior) {
+    if (quantidade > qtdInferior || quantidade < 0) {
         alert ('Quantidade Indisponível');
     } else {
         qtdInferior = qtdInferior - quantidade;
